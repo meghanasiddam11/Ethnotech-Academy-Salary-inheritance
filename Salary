@@ -1,0 +1,12 @@
+public class Main {
+    public static void main(String[] args) {
+        Employee[] staff = {
+            new Manager("Sarah J.", 101, 8000.0, 1500.0),
+            new Salesperson("Mike D.", 102, 3000.0, 0.10, 20000.0)
+        };
+
+        for (Employee e : staff) {
+            e.displayInfo();
+        }
+    }
+}
